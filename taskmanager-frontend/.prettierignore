@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+.vscode
+.idea
+coverage
+cypress/videos
+cypress/screenshots
+build
